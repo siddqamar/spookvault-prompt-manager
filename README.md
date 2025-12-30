@@ -32,11 +32,11 @@ SpookVault was built to solve **my own problem first** and that aligns with a we
 
 With that mindset, I started building SpookVault.
 
-Later, I had a conversation with **Joana Carrasqueira**, who serves as a **Lead in Vibe Coding at Google DeepMind**, and she encouraged me to share the app once it’s fully done — which further validated the direction of this project.
+Later, I had a conversation with **Joana Carrasqueira**, who serves as a **Lead in Vibe Coding at Google DeepMind**, and she encouraged me to share the app once it’s fully done.
 
 ---
 
-**SpookVault** is a **personal prompt vault** — similar in concept to a note-taking app like Notion, but **focused only on prompts**.
+**SpookVault** is a **personal prompt vault** similar in concept to a note-taking app like Notion, but **focused only on prompts**.
 
 It allows users to:
 - Save prompts privately  
