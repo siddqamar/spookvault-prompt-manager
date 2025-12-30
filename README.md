@@ -1,13 +1,9 @@
-# SpookVault 👻  
-*A vibe-coded personal prompt vault built with Gemini 3 Preview*
+<h1 align="center">SpookVault 👻</h1>
 
----
 
-## Overview
+**SpookVault** is a web-based prompt manager that helps users **save, organize, and reuse AI prompts that actually work**.
 
-**SpookVault** is a private, web-based prompt manager that helps users **save, organize, and reuse AI prompts that actually work**.
-
-This project was **vibe coded** using **Gemini 3 Pro inside Google AI Studio** during the Kaggle hackathon by **Google DeepMind**.  
+This project was **vibe coded** using **Gemini 3 Pro inside Google AI Studio** during the [Kaggle hackathon by Google DeepMind](https://www.kaggle.com/competitions/gemini-3/overview/timeline).
 Since it was the Holiday season, the product was intentionally given a **Halloween-themed identity**, while solving a very real, everyday problem.
 
 Although the project could not be submitted to the hackathon due to time constraints and my midterms, it evolved into a fully working application that is now **actively used** and **open-sourced** as a contribution to the community.
@@ -30,7 +26,7 @@ There is no single place to store **personal prompts that already worked**.
 
 Public prompt libraries exist, but they solve **discovery**, not **reuse**.
 
-SpookVault was built to solve **my own problem first** — and that aligns with a well-known insight shared by Shark Tank judges:
+SpookVault was built to solve **my own problem first** and that aligns with a well-known insight shared by Shark Tank judges:
 
 > *People who solve their own problems well are often capable of solving much bigger problems.*
 
@@ -55,7 +51,7 @@ There are **no generic or public prompts** by default.
 
 ## Tech Stack
 
-- **AI:** Gemini 3 Preview (Google AI Studio)  
+- **Code:** Gemini 3 Pro  
 - **Authentication:** Supabase Auth  
 - **Database:** Supabase  
 - **Frontend:** Typescript & Vite  
